@@ -74,7 +74,8 @@ h1 span {
 }
 .intro p + p { margin-top: .63rem; }
 .intro a, .intro strong { color: var(--pine); font-weight: 550; }
-.intro a:not(:hover, :focus-visible) { text-decoration: none; }
+.intro a:not([href^="mailto:"], :hover, :focus-visible) { text-decoration: none; }
+.intro a[href^="mailto:"] { white-space: nowrap; }
 .intro .mentor { font-weight: 500; white-space: nowrap; }
 .intro .team, .intro .topic { display: inline-block; }
 .org-mark, .university { white-space: nowrap; }
